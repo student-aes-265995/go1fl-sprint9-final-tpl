@@ -21,9 +21,9 @@ func TestGenerateRandomElements(t *testing.T) {
 				t.Fatalf("длина слайса = %d, ожидалось %d", len(data), tt.wantLen)
 			}
 			for i, value := range data {
-			if value <= 0 {
-				t.Errorf("элемент [%d] = %d, ожидалось положительное число", i, value)
-			}
+				if value <= 0 {
+					t.Errorf("элемент [%d] = %d, ожидалось положительное число", i, value)
+				}
 			}
 		})
 	}
